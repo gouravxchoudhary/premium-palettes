@@ -61,4 +61,4 @@ MIT — free to use in personal and commercial projects. A star ⭐ helps others
 
 ---
 
-Made by [Gourav Choudhary](https://gourav.techbenchpro.com) · [TechBenchPro](https://techbenchpro.com)
+Made by [Gourav Choudhary]
